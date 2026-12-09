@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { registerRewardTarget, type RewardTarget } from '@/store';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
+import { Text } from '../AppText';
 import { Icon, type IconName } from '../Icon';
 
 interface PillProps {

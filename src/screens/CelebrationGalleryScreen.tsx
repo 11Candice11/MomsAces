@@ -1,5 +1,5 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { BigButton, ScreenFrame } from '@/components';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { BigButton, ScreenFrame, Text } from '@/components';
 import { ECONOMY } from '@/domain/rewards/economy';
 import type { MotionLevel } from '@/domain/shared/motionLevel';
 import { celebrate, type CelebrationEvent } from '@/store';

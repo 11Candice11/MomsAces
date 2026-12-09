@@ -1,7 +1,8 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
+import { Pressable, StyleSheet } from 'react-native';
 
 import { useTheme } from '@/theme';
 
+import { Text } from './AppText';
 import { Icon, type IconName } from './Icon';
 
 interface IconButtonProps {

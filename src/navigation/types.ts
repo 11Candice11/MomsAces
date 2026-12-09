@@ -14,6 +14,7 @@ export type RootStackParamList = {
   Path: undefined;
   StandWithHelp: undefined;
   ExerciseSession: undefined;
+  ActiveExercise: { exerciseIds: string[]; startIndex?: number };
   Solitaire: undefined;
   Win: undefined;
   Settings: undefined;

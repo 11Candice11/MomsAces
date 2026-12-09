@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
+import { Pressable, StyleSheet, View, type LayoutChangeEvent } from 'react-native';
 import type { HandCard } from '@/domain/tasks/hand';
 import type { TaskId } from '@/domain/tasks/definitions';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
+import { Text } from '../AppText';
 import { Icon } from '../Icon';
 import { TASK_ICONS, taskStrings } from '../taskIcons';
 

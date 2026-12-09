@@ -1,6 +1,6 @@
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 
-import { ScreenFrame } from '@/components';
+import { ScreenFrame, Text } from '@/components';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
 

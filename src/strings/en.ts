@@ -196,18 +196,61 @@ export const en = {
     step4Title: 'Well done!',
     step4Body: 'You did it with help!',
     sitDownKind: 'Lovely work, taking a seat. That was a good effort.',
+    /** Motivations during countdown. Pools let variety in; one is picked per session. */
+    motivations: {
+      start: [
+        "You're doing great!",
+        'Stand tall!',
+        'Well done!',
+        'Keep going!',
+      ] as const,
+      middle: [
+        'Keep your knees straight.',
+        'Steady as you go.',
+        "You're doing fabulous.",
+        'Excellent work.',
+      ] as const,
+      almostDone: [
+        "You're almost there!",
+        'Nearly finished!',
+        'Just a few more seconds!',
+        'Almost done!',
+      ] as const,
+    },
   },
 
   exercises: {
     title: 'Seated Exercises',
+    activeExercise: 'Active Exercise',
     easyOnJoints: 'Easy on joints',
     start: 'Start',
     next: 'Next',
+    nextArrow: 'Next →',
+    finish: 'Finish ✓',
     stop: 'Stop',
     sessionComplete: 'Session complete',
     stoppedKindly: 'No problem at all. We can do more any time.',
     placeholderName: (n: number) => `Exercise ${n}`,
     placeholderInstruction: 'The real exercise will be added soon. Just relax and breathe.',
+    // Active exercise screen
+    getReady: 'Get ready',
+    seconds: 'SECONDS',
+    paused: 'Paused. Tap to continue',
+    wellDone: 'Well done!',
+    switchSides: 'Now switch sides',
+    stepStatus: {
+      done: 'Done',
+      active: 'Active',
+      next: 'Next',
+    },
+    // Completion
+    completionMessage: (name: string) => `You did it, ${name}! Wonderful work today.`,
+    exercisesCompleted: (count: number) =>
+      `${count} exercise${count === 1 ? '' : 's'} completed`,
+    backToMoveHub: 'Back to Move Hub',
+    // Stop confirmation
+    stopRoutine: 'Stop this routine?',
+    keepGoing: 'Keep going',
   },
 
   move: {
@@ -218,6 +261,40 @@ export const en = {
     withHelper: 'With a helper',
     safeSteps: (n: number) => `${n} safe steps`,
     minutes: (n: number) => `${n} mins`,
+    hubTitle: 'Move Hub',
+    // Mode toggle
+    seated: 'Seated',
+    standing: 'Standing',
+    // Section titles
+    seatedTitle: 'Seated Exercises',
+    standingTitle: 'Standing Exercises',
+    // Subtitles
+    seatedSubtitle:
+      'A gentle daily stretch routine designed for comfort, ease, and steady circulation.',
+    standingSubtitle:
+      'A light, steady routine to wake up your legs, balance, and energy. Always with a chair close by.',
+    // Duration chips
+    durationChip: (mins: number, mode: string) =>
+      `${mins} MIN${mins > 1 ? 'S' : ''} · ${mode.toUpperCase()}`,
+    allSeated: 'ALL SEATED',
+    // Ace's notes
+    aceNoteLabel: "ACE'S CHEERFUL NOTE",
+    seatedNote: (name: string) =>
+      `"Comfortable in your chair? Let's do 3 gentle stretches together, ${name}!"`,
+    standingNote: (name: string) =>
+      `"Chair close by? Let's get up and move together, ${name}! Slow and steady wins."`,
+    // Exercise card
+    howToDoIt: 'How to do it',
+    takeCare: 'Take care',
+    // Progress
+    progress: (done: number, total: number) => `${done} of ${total} done`,
+    allComplete: 'All done today!',
+    // Button
+    startExercises: 'Start Exercises',
+    // Safety banner
+    safetyBanner:
+      'Always keep a sturdy chair within reach, and skip any movement that doesn\'t feel right.',
+    dismiss: 'Got it',
   },
 
   play: {

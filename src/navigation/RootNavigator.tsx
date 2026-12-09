@@ -1,6 +1,7 @@
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
+import { ActiveExerciseScreen } from '@/screens/ActiveExerciseScreen';
 import { BatteryGuideScreen } from '@/screens/BatteryGuideScreen';
 import { CelebrationGalleryScreen } from '@/screens/CelebrationGalleryScreen';
 import { ExerciseSessionScreen } from '@/screens/ExerciseSessionScreen';
@@ -31,6 +32,7 @@ export function RootNavigator() {
         <Stack.Screen name="Path" component={PathScreen} />
         <Stack.Screen name="StandWithHelp" component={StandWithHelpScreen} />
         <Stack.Screen name="ExerciseSession" component={ExerciseSessionScreen} />
+        <Stack.Screen name="ActiveExercise" component={ActiveExerciseScreen} />
         <Stack.Screen name="Solitaire" component={SolitaireScreen} />
         <Stack.Screen name="Win" component={WinScreen} />
         <Stack.Screen name="Settings" component={SettingsScreen} />

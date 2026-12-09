@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import Animated, {
   Easing,
   useAnimatedStyle,
@@ -9,6 +9,7 @@ import Animated, {
 import type { PlayerRank } from '@/domain/progression/types';
 import { strings } from '@/strings';
 import { useMotion, useTheme } from '@/theme';
+import { Text } from '../../AppText';
 import { Icon } from '../../Icon';
 import { Mascot, useAceLine } from '../../mascot';
 import { CelebrationOverlay } from '../CelebrationOverlay';

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, {
   cancelAnimation,
   Easing,
@@ -13,6 +13,7 @@ import { ECONOMY } from '@/domain/rewards/economy';
 import type { TaskId } from '@/domain/tasks/definitions';
 import { strings } from '@/strings';
 import { useMotion, useTheme } from '@/theme';
+import { Text } from '../AppText';
 import { Icon } from '../Icon';
 import { RewardChip } from '../RewardChip';
 import { TASK_ICONS, taskStrings } from '../taskIcons';

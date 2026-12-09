@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, View } from 'react-native';
 import Animated, {
   cancelAnimation,
   Easing,
@@ -11,6 +11,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { strings } from '@/strings';
 import { useMotion, useTheme } from '@/theme';
+import { Text } from '../AppText';
 import { POSES, type MascotPose } from './poses';
 
 export type MascotSize = 'small' | 'large';

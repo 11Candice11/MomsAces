@@ -1,7 +1,8 @@
-import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
+import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { useTheme } from '@/theme';
 
+import { Text } from './AppText';
 import { Icon, type IconName } from './Icon';
 
 export type BigButtonVariant = 'primary' | 'secondary' | 'burgundy';

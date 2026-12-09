@@ -1,6 +1,7 @@
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
+import { Text } from '../../AppText';
 import { PlayingCard } from '../../cards/PlayingCard';
 import { Icon } from '../../Icon';
 import { CelebrationOverlay } from '../CelebrationOverlay';

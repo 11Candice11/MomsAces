@@ -1,3 +1,4 @@
+export { Text } from './AppText';
 export { BigButton, type BigButtonVariant } from './BigButton';
 export { ConfirmDialog } from './ConfirmDialog';
 export { HelpButton } from './HelpButton';

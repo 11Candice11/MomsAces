@@ -1,6 +1,6 @@
 import { useNavigation } from '@react-navigation/native';
-import { Text, View } from 'react-native';
-import { BigButton, ScreenFrame } from '@/components';
+import { View } from 'react-native';
+import { BigButton, ScreenFrame, Text } from '@/components';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
 

@@ -8,7 +8,7 @@ export const fonts = {
 export const fontSizes = {
   body: 20,
   bodyLarge: 24,
-  button: 26,
+  button: 22,
   title: 32,
   hero: 44,
 } as const;

@@ -1,14 +1,14 @@
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { ReactNode } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import type { RootStackParamList } from '@/navigation/types';
 import { strings } from '@/strings';
 import { useTheme } from '@/theme';
 
-import { BigButton } from './BigButton';
+import { Text } from './AppText';
 import type { IconName } from './Icon';
 import { HelpButton } from './HelpButton';
 import { IconButton } from './IconButton';
@@ -95,39 +95,63 @@ export function ScreenFrame({
           {title}
         </Text>
       ) : null}
-      <View style={[styles.content, { padding: theme.spacing.md }]}>{children}</View>
 
       {primaryAction ? (
         <View
           style={[
-            styles.actions,
+            styles.tabContainer,
             {
               paddingHorizontal: theme.spacing.md,
-              paddingBottom: theme.spacing.md,
-              gap: theme.touch.gap,
+              paddingTop: theme.spacing.sm,
+              backgroundColor: theme.colors.velvetRaised,
+              borderRadius: theme.radii.pill,
+              margin: theme.spacing.md,
+              padding: 4,
             },
           ]}
         >
           {secondaryAction ? (
-            <BigButton
-              variant="secondary"
-              label={secondaryAction.label}
-              icon={secondaryAction.icon}
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={secondaryAction.label}
               disabled={secondaryAction.disabled}
               onPress={secondaryAction.onPress}
-              style={styles.secondary}
-            />
+              style={[
+                styles.tab,
+                {
+                  backgroundColor: 'transparent',
+                  borderRadius: theme.radii.pill,
+                  minHeight: 44,
+                },
+              ]}
+            >
+              <Text style={[theme.text.bodyBold, { color: theme.colors.cream }]}>
+                {secondaryAction.label}
+              </Text>
+            </Pressable>
           ) : null}
-          <BigButton
-            variant="primary"
-            label={primaryAction.label}
-            icon={primaryAction.icon}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={primaryAction.label}
             disabled={primaryAction.disabled}
             onPress={primaryAction.onPress}
-            style={styles.primary}
-          />
+            style={[
+              styles.tab,
+              {
+                backgroundColor: theme.colors.gold,
+                borderRadius: theme.radii.pill,
+                minHeight: 44,
+              },
+            ]}
+          >
+            <Text style={[theme.text.bodyBold, { color: theme.colors.text }]}>
+              {primaryAction.label}
+            </Text>
+          </Pressable>
         </View>
       ) : null}
+
+      <View style={[styles.content, { padding: theme.spacing.md }]}>{children}</View>
     </View>
   );
 }
@@ -142,7 +166,15 @@ const styles = StyleSheet.create({
   title: { flexGrow: 1, flexShrink: 0 },
   topActions: { flexDirection: 'row', marginLeft: 'auto' },
   content: { flex: 1 },
-  actions: { flexDirection: 'row', alignItems: 'stretch' },
-  secondary: { flex: 1 },
-  primary: { flex: 2 },
+  tabContainer: { 
+    flexDirection: 'row', 
+    gap: 4,
+  },
+  tab: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 12,
+  },
 });

@@ -1,8 +1,7 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Text } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Icon, type IconName } from '@/components';
+import { Icon, Text, type IconName } from '@/components';
 import { HomeScreen } from '@/screens/HomeScreen';
 import { MoveScreen } from '@/screens/MoveScreen';
 import { PlayScreen } from '@/screens/PlayScreen';

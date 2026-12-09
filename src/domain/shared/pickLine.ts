@@ -11,3 +11,8 @@ export function pickLine<T>(lines: readonly T[], seed: number): T {
 export function daySeed(dateKey: string): number {
   return Math.round(startOfDateKey(dateKey) / 86_400_000);
 }
+
+/** A seed based on the current timestamp for session-level variation (not stable across sessions). */
+export function sessionSeed(): number {
+  return Math.floor(Date.now() / 1000);
+}

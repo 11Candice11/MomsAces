@@ -1,6 +1,7 @@
-import { Modal, StyleSheet, Text, View } from 'react-native';
+import { Modal, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useMotion, useTheme } from '@/theme';
+import { Text } from './AppText';
 import { BigButton } from './BigButton';
 import { Mascot } from './mascot';
 

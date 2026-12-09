@@ -1,7 +1,7 @@
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { ConfirmDialog, Icon, ScreenFrame } from '@/components';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { ConfirmDialog, Icon, ScreenFrame, Text } from '@/components';
 import { celebrateCard } from '@/components/celebrations/celebrateCard';
 import { AllPlayedCard, FeaturedCard } from '@/components/hand/FeaturedCard';
 import { HandProgress } from '@/components/hand/HandProgress';

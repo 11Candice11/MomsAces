@@ -1,8 +1,9 @@
 import { useEffect, type ReactNode } from 'react';
-import { BackHandler, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { BackHandler, ScrollView, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useMotion, useTheme } from '@/theme';
+import { Text } from '../AppText';
 import { BigButton } from '../BigButton';
 
 interface CelebrationOverlayProps {
